@@ -1,0 +1,10 @@
+{
+  "description": "Manage customer contacts and project referrals in one place, making it easy to organize leads and track which projects match each customer.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
