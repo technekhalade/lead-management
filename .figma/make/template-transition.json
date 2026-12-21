@@ -1,0 +1,7 @@
+{
+  "operationId": "f4bf3241-f9f0-869a-bc1a-5e1eff6a5eab",
+  "targetTemplate": "ReactNextJsWithPayloadV1",
+  "startingRef": "refs/heads/figma/poppy-digest-e853",
+  "startingSha": "153e8064cda42b95cc0c724f9ac28c8bf7bdb277",
+  "preTransitionSha": "5ad243e0ec3ce9ef97afd1b569a4df38218ff523"
+}
