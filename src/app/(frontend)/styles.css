@@ -1,0 +1,43 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: 'Inter', system-ui, sans-serif;
+  --font-display: 'Manrope', 'Inter', system-ui, sans-serif;
+  --color-ink: #191d30;
+  --color-muted: #596179;
+  --color-line: #e5e8f0;
+  --color-canvas: #f7f8fc;
+  --color-brand: #5945cf;
+  --color-brand-dark: #4733b1;
+  --color-brand-soft: #efebff;
+}
+
+@layer base {
+  :where(a, button, input, select):focus-visible {
+    outline: 2px solid #5945cf;
+    outline-offset: 3px;
+  }
+}
+
+.figma-custom-code-fragment {
+  display: contents;
+}
+
+.figma-bypass-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 2147483647;
+  transform: translateY(-150%);
+  border-radius: 6px;
+  background: #111827;
+  color: #fff;
+  padding: 8px 12px;
+  font: 600 14px/1.2 system-ui, sans-serif;
+  text-decoration: none;
+}
+
+.figma-bypass-link:focus {
+  transform: translateY(0);
+}
